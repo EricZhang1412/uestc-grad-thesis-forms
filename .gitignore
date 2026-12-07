@@ -1,0 +1,28 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+
+# Compiled PDFs (remove the line below if you want to track PDFs in Git)
+# *.pdf
+
+# Packaged archives (e.g. Overleaf export zip)
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

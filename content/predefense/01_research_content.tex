@@ -1,0 +1,41 @@
+% ============================================================================
+%  content/predefense/01_research_content.tex
+%  预答辩报告表 —— 学位论文研究内容
+% ============================================================================
+
+\formsection{学位论文研究内容}
+
+\begingroup
+\xiaosi
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\noindent\begin{tabularx}{\textwidth}{|C{2.08cm}|Z|}
+  \hline
+  \rule[-5pt]{0pt}{20pt}课题类型 & \showtopictype \\
+  \hline
+  \rule[-5pt]{0pt}{20pt}课题来源 & \showtopicsource \\
+  \hline
+\end{tabularx}%
+\endgroup
+
+\begin{formbox}[height fill=true]{学位论文的研究目标、研究内容及解决的关键性问题（可续页）}
+
+\boxsec{（一）研究目标}
+本学位论文围绕复杂动态场景下的高效智能计算理论与方法展开系统研究，旨在解决现有模型在非平稳分布偏移下表征易退化、高维迭代求解复杂度过高以及多模块端到端部署稳定性不足等核心问题，构建兼具理论收敛保障与工程实时性的统一算法与原型系统。
+
+\boxsec{（二）主要研究内容}
+\begin{enumerate}[label={\arabic*.}, leftmargin=2.2em]
+  \item \textbf{面向非平稳复杂场景的鲁棒表征与不确定性建模（第 2 章）：}提出基于信息瓶颈与分布鲁棒约束的特征解耦框架，建立了有界分布偏移下的泛化误差上界，显著增强了模型在强噪声及跨域工况下的鲁棒性。
+  \item \textbf{基于分层低秩先验的高效自适应求解算法（第 3 章）：}构建稀疏结构诱导的分层近似求解器，结合自适应步长与鲁棒动量截断机制，在保持数值精度的同时大幅降低了时间与存储复杂度，并给出了严格的收敛性证明。
+  \item \textbf{多目标协同优化与低延迟原型系统实现（第 4 章）：}针对多任务联合训练中的梯度冲突问题提出动态帕累托投影策略，结合定制稀疏融合算子完成边缘端高效原型部署，并在多组公开基准与实测场景中完成了全面验证。
+\end{enumerate}
+
+\boxsec{（三）解决的关键性问题}
+\begin{enumerate}[label={（\arabic*）}, leftmargin=2.8em]
+  \item 解决了非平稳复杂场景下特征表征退化与缺乏可计算泛化界的问题，在跨分布测试基准上平均准确率提升 4.2\% 以上。
+  \item 突破了高维复杂迭代计算的时间与显存瓶颈，将单步求解复杂度由 $\mathcal{O}(N^2)$ 降至 $\mathcal{O}(N \log N)$，整体推理加速比达到 2.6 倍以上。
+  \item 解决了多模块联合优化的梯度冲突与边缘部署延迟难题，实现了面向实际工程任务的端到端低延迟稳定运行。
+\end{enumerate}
+
+\end{formbox}

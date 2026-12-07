@@ -1,0 +1,43 @@
+% ============================================================================
+%  content/proposal/01_research_content.tex
+%  开题报告表 —— 学位论文研究内容
+% ============================================================================
+
+\formsection{学位论文研究内容}
+
+\begingroup
+\xiaosi
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\noindent\begin{tabularx}{\textwidth}{|C{2.08cm}|Z|}
+  \hline
+  \rule[-5pt]{0pt}{20pt}课题类型 & \showtopictype \\
+  \hline
+  \rule[-5pt]{0pt}{20pt}课题来源 & \showtopicsource \\
+  \hline
+\end{tabularx}%
+\endgroup
+
+\begin{sideformbox}[height fill=true]{1.08cm}{%
+  \xiaosi\linespread{1.3}\selectfont 学\\位\\论\\文\\研\\究\\内\\容%
+}{学位论文的研究目标、研究内容及拟解决的关键性问题（可续页）}
+
+\boxsec{（一）研究目标}
+本学位论文围绕面向复杂场景的高效智能计算核心问题，针对现有方法在动态环境适应性不足、计算开销过高以及理论泛化界缺乏刻画等方面的局限，拟构建一套兼具理论可解释性与工程高效性的统一建模与求解框架，实现复杂任务下的高精度、低延迟稳定推理，并在典型公开基准与实际系统平台上完成全面验证。
+
+\boxsec{（二）主要研究内容}
+\begin{enumerate}[label={\arabic*.}, leftmargin=2.2em]
+  \item \textbf{面向复杂场景的多模态特征表示与鲁棒建模方法：}系统分析复杂非平稳环境中的噪声扰动与分布偏移机理，提出自适应特征解耦与不确定性量化机制，提升表征学习的稳定性与判别能力。
+  \item \textbf{低复杂度高效求解与自适应优化算法：}基于稀疏结构先验与分层近似策略，建立计算复杂度与误差上界的定量折中模型，设计可并行加速的迭代求解算法，显著降低高维场景下的存储与计算开销。
+  \item \textbf{端到端系统原型实现与综合实验评估：}搭建面向典型应用场景的实验验证平台，从收敛速度、推理精度、资源占用及跨场景泛化能力等维度与主流方法开展对比与消融实验。
+\end{enumerate}
+
+\boxsec{（三）拟解决的关键性问题}
+\begin{enumerate}[label={（\arabic*）}, leftmargin=2.8em]
+  \item \textbf{强非平稳与分布偏移下的表征退化问题：}如何在先验样本受限的条件下实现域不变特征的有效提取，并给出可验证的泛化误差上界。
+  \item \textbf{算法精度与实时计算开销的矛盾问题：}如何在不显著损失求解精度的前提下，突破高维矩阵运算与迭代收敛的性能瓶颈。
+  \item \textbf{多模块协同优化的稳定性问题：}如何设计端到端联合训练与数值稳定控制策略，避免复杂迭代过程中出现梯度退化或后时发散现象。
+\end{enumerate}
+
+\end{sideformbox}

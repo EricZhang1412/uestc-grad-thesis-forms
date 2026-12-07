@@ -1,0 +1,48 @@
+% ============================================================================
+%  content/predefense/03_innovations_problems.tex
+%  预答辩报告表 —— 学位论文的主要创新点及存在的问题与改进思路
+% ============================================================================
+
+\formsection[学位论文的主要创新点]{学位论文的主要创新点（限填5项，每项不超过100字）}
+
+\begingroup
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\noindent\begin{tabularx}{\textwidth}{|C{0.72cm}|Z|C{1.50cm}|}
+  \hline
+  {\xiaosi\bfseries 序} &
+  \multicolumn{1}{Y|}{{\xiaosi\bfseries 创\hspace{1.2em}新\hspace{1.2em}点}} &
+  {\xiaosi\bfseries 对应论文章节} \\
+  \hline
+  {\xiaosi 1} & {\xiaosi\setlength{\parindent}{24pt}\indent 提出了面向非平稳复杂场景的分布鲁棒特征解耦框架，引入信息瓶颈与不确定性量化约束，从理论上推导了有界分布偏移下的泛化误差上界，显著提升了跨域鲁棒性。} & {\xiaosi 第 2 章} \\
+  \hline
+  {\xiaosi 2} & {\xiaosi\setlength{\parindent}{24pt}\indent 提出了基于分层低秩结构先验的自适应近端迭代求解算法，结合鲁棒动量截断策略将单步运算复杂度由 $\mathcal{O}(N^2)$ 降至 $\mathcal{O}(N \log N)$，并严格证明了算法的局部线性收敛性。} & {\xiaosi 第 3 章} \\
+  \hline
+  {\xiaosi 3} & {\xiaosi\setlength{\parindent}{24pt}\indent 设计了面向多任务联合训练的动态帕累托梯度投影优化机制与边缘端稀疏融合算子，有效缓解了表征精度与模型轻量化之间的梯度冲突，实现了受限硬件平台上的端到端低延迟推理。} & {\xiaosi 第 4 章} \\
+  \hline
+  {\xiaosi 4} & \rule[-20pt]{0pt}{50pt} & \\
+  \hline
+  {\xiaosi 5} & \rule[-20pt]{0pt}{50pt} & \\
+  \hline
+\end{tabularx}%
+\endgroup
+
+% ---- 学位论文存在的问题、可改进之处及改进思路（无缝拼接，可续页） ----
+\begin{formbox}[height fill=true]{学位论文存在的问题、可改进之处及改进思路}
+
+\boxsec{（一）学位论文目前存在的问题与可改进之处}
+\begin{enumerate}[label={\arabic*.}, leftmargin=2.2em]
+  \item \textbf{理论假设条件的普适性有待进一步放宽：}第 3 章收敛性定理目前建立在局部强凸与有界梯度假设之上，对更具一般性的高度非凸目标函数尚未给出全局收敛刻画。
+  \item \textbf{极端工况下的对比实验维度仍可进一步丰富：}第 4 章中对于超高并发流式输入及长时间连续运行的能耗与稳定性评估样本量仍偏少，与最新一年发表方法的横向对比有待补充。
+  \item \textbf{论文行文与图表细节尚需进一步打磨：}部分章节公式符号前后一致性、长图的清晰度及中英文摘要的凝练度仍有提升空间。
+\end{enumerate}
+
+\boxsec{（二）后续改进思路}
+\begin{enumerate}[label={\arabic*.}, leftmargin=2.2em]
+  \item 尝试引入 Polyak--\L{}ojasiewicz（PL）条件对第 3 章核心定理进行推广，并在讨论部分明确界定算法适用边界，增强理论分析的严谨性。
+  \item 在预答辩后一个月内补充最新对比基线实验及长时连续运行压力测试结果，完善消融分析图表与误差条统计。
+  \item 严格对照《电子科技大学研究生学位论文撰写规范》逐章核查符号表、参考文献格式及中英文摘要表达，确保正式送审稿达到高质量水平。
+\end{enumerate}
+
+\end{formbox}

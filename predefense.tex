@@ -1,0 +1,35 @@
+% ============================================================================
+%  predefense.tex
+%  电子科技大学学术学位研究生学位论文预答辩报告表
+%  编译方式：latexmk predefense.tex  或  xelatex predefense.tex
+% ============================================================================
+\documentclass[predefense]{uestc-form}
+
+% 导入三表共享的个人及论文元数据
+\input{metadata}
+
+% 本表专属信息（可按实际时间修改；留空则显示空白待手写）
+\formdate{2028}{12}{15}
+
+% 是否已达到培养方案规定的学分要求 / 研究成果要求：是 / 否（或 yes / no，留空不勾选）
+\creditmet{是}
+\achievementmet{是}
+
+\begin{document}
+
+% 封面
+\makecover
+
+% 一、学位论文研究内容（课题类型、课题来源、研究目标、研究内容及解决的关键性问题，可续页）
+\input{content/predefense/01_research_content}
+
+% 二、取得的主要研究成果（成果汇总表、学位论文工作总体完成情况、学分与成果达标勾选）
+\input{content/predefense/02_achievements}
+
+% 三、学位论文的主要创新点（限填5项，每项不超过100字）及存在的问题与改进思路
+\input{content/predefense/03_innovations_problems}
+
+% 四、预答辩审查意见（单页打印供预答辩专家组及学位评定分委员会签字）
+\input{content/predefense/04_review_opinion}
+
+\end{document}

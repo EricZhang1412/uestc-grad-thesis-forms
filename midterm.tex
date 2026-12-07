@@ -1,0 +1,32 @@
+% ============================================================================
+%  midterm.tex
+%  电子科技大学学术学位研究生学位论文中期考评表
+%  编译方式：latexmk midterm.tex  或  xelatex midterm.tex（如需 BibTeX 成果列表则额外运行 bibtex）
+% ============================================================================
+\documentclass[midterm]{uestc-form}
+
+% 导入三表共享的个人及论文元数据
+\input{metadata}
+
+% 本表专属信息（可按实际时间修改；留空则显示空白待手写）
+\formdate{2027}{12}{15}
+\proposalpassdate{2026}{12}{15}
+
+% 是否已达到培养方案规定的学分要求：是 / 否（或 yes / no，留空则不勾选）
+\creditmet{是}
+
+\begin{document}
+
+% 封面
+\makecover
+
+% 一、已完成的主要工作（开题通过时间、课程学分、论文研究进展、阶段性研究成果，可续页）
+\input{content/midterm/01_completed_work}
+
+% 二、存在的主要问题和解决办法（可续页）
+\input{content/midterm/02_problems_solutions}
+
+% 三、中期考评审查意见（单页打印供导师、专家组及学院签字）
+\input{content/midterm/03_review_opinion}
+
+\end{document}

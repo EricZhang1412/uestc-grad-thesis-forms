@@ -1,0 +1,31 @@
+% ============================================================================
+%  proposal.tex
+%  电子科技大学学术学位研究生学位论文开题报告表
+%  编译方式：latexmk proposal.tex  或  xelatex -> bibtex -> xelatex -> xelatex
+% ============================================================================
+\documentclass[proposal]{uestc-form}
+
+% 导入三表共享的个人及论文元数据
+\input{metadata}
+
+% 可在此单独覆盖本表的填表日期（留空则显示空白待手写）
+\formdate{2026}{12}{07}
+
+\begin{document}
+
+% 封面
+\makecover
+
+% 一、学位论文研究内容（含课题类型、课题来源、研究目标与关键性问题，可续页）
+\input{content/proposal/01_research_content}
+
+% 二、学位论文研究依据（选题依据、国内外现状、主要参考文献、已有工作积累，约2000字，可续页）
+\input{content/proposal/02_research_basis}
+
+% 三、学位论文研究计划及预期目标（理论方法、可行性分析、研究计划进度表、预期创新点）
+\input{content/proposal/03_research_plan}
+
+% 四、开题报告审查意见（单页打印供导师、考评组及学院签字）
+\input{content/proposal/04_review_opinion}
+
+\end{document}

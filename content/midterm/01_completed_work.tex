@@ -1,0 +1,81 @@
+% ============================================================================
+%  content/midterm/01_completed_work.tex
+%  中期考评表 —— 已完成的主要工作
+% ============================================================================
+
+\formsection{已完成的主要工作}
+
+\begingroup
+\xiaosi
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\noindent\begin{tabularx}{\textwidth}{|L{9.49cm}|Z|}
+  \hline
+  \multicolumn{2}{|l|}{\rule[-4pt]{0pt}{18pt}{\bfseries 1.开题报告通过时间：}\showproposalpassdate} \\
+  \hline
+  \multicolumn{2}{|l|}{\rule[-4pt]{0pt}{18pt}{\bfseries 2. 课程学习情况}} \\
+  \hline
+  \rule[-4pt]{0pt}{18pt}是否已达到培养方案规定的学分要求 & \showcreditmet \\
+  \hline
+  \multicolumn{2}{|l|}{\rule[-4pt]{0pt}{18pt}{\bfseries 3. 论文研究进展}} \\
+  \hline
+\end{tabularx}%
+\endgroup
+
+% ---- 3. 论文研究进展（可续页） ----
+\begin{formbox}{按照开题计划，填写开题以来学位论文工作的研究进展。视具体研究内容，可包括理论、计算、实验（或实证）等方面（可续页）}
+
+\boxsec{（1）理论建模与分析进展}
+自开题报告通过以来，严格按照既定研究计划推进各项工作。针对开题报告中提出的第一项核心问题，完成了非平稳场景下的分布鲁棒表征建模，从理论上建立了在有界分布偏移条件下的泛化误差上界，证明了所引入的结构稀疏正则项对抑制过拟合与噪声放大的有效性。
+
+\boxsec{（2）算法设计与计算实现}
+围绕第二项研究内容，提出了基于分层低秩近似的自适应近端迭代求解算法，将单步矩阵运算复杂度由 $\mathcal{O}(N^2)$ 降低至 $\mathcal{O}(N \log N)$。完成了核心求解模块的 C++/Python 混合编程实现与多卡并行加速，建立了标准化的开源代码仓库与单元测试集。
+
+\boxsec{（3）实验验证与阶段性结果}
+在三个典型公开基准数据集以及实验室自建的复杂场景实测数据集上开展了与五种主流基线方法的对比与消融实验。阶段性实验结果如表~\ref{tab:midterm-progress} 所示，所提方法在精度与计算耗时两项关键指标上均取得明显提升。
+
+\begin{formtable}
+  \captionof{table}{开题以来阶段性实验对比结果示例}
+  \label{tab:midterm-progress}
+  \begin{tabular}{lccc}
+    \toprule
+    对比方法 & 测试准确率（\%） & 单步耗时（ms） & 显存占用（GB） \\
+    \midrule
+    基线方法 A & 87.4 & 42.6 & 8.4 \\
+    基线方法 B & 89.1 & 38.2 & 7.9 \\
+    本文阶段性方法 & \textbf{92.8} & \textbf{15.3} & \textbf{4.6} \\
+    \bottomrule
+  \end{tabular}
+\end{formtable}
+
+\end{formbox}
+
+% ---- 4. 阶段性研究成果标题栏与内容框（无缝拼接，可续页） ----
+\joinbelowtable
+\begingroup
+\xiaosi
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.35}
+\noindent\begin{tabularx}{\textwidth}{|Z|}
+  \hline
+  \rule[-4pt]{0pt}{18pt}{\bfseries 4. 阶段性研究成果} \\
+  \hline
+\end{tabularx}%
+\endgroup
+
+\begin{formbox}[height fill=true]{按《研究生学位论文撰写格式规范》的格式要求分类填写与学位论文相关的阶段性研究成果，例如期刊论文、会议论文、专利、科研获奖等。限填第一作者或导师为第一作者时的第二作者成果，其中已录用、已投稿或拟投稿的在括号内注明（可续页）}
+
+% 方式一：按官方格式规范手动列出（以下前两条保留原表官方格式示例，请替换为本人成果）
+\begin{achievementlist}
+  \item \textbf{San Zhang}, Si Li, Wu Wang. Discrete quasi-Helmholtz decomposition for 3-D high-contrast lossy dielectric problems [J]. IEEE Antennas and Wireless Propagation Letters, 2017, 16: 1480-1483.
+  \item Si Li, \textbf{San Zhang}. A model independent scheme of adaptive focusing for wireless powering to in-body shifting medical device [J]. IEEE Transactions on Antennas and Propagation（拟于2018年1月投稿）.
+  \item \textbf{张三}, 李四. 面向复杂场景的分层低秩高效计算方法[P]. 中国发明专利, 申请号: CN202710000001.X（实审中）.
+\end{achievementlist}
+
+% 方式二（可选）：直接使用 BibTeX + thesis-uestc.bst 从 publications.bib 自动生成成果列表。
+% 若改用方式二，请注释上方 achievementlist，取消下方两行注释并执行 latexmk midterm.tex：
+% \nocite{*}
+% \formbibliography[]{publications}
+
+\end{formbox}
